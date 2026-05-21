@@ -12,7 +12,7 @@
 
 - [核心功能](#核心功能)
 - [系统架构](#系统架构)
-- [界面预览](#界面预览)
+- [工作流预览](#工作流预览)
 - [快速启动](#快速启动)
 - [API 端点](#api-端点)
 - [环境变量](#环境变量)
@@ -98,9 +98,9 @@ Agent 根据文件名和代码内容自动匹配最合适的系统 Prompt：
 | `class`, `function`, `def`, `complex`, `refactor` | `QUALITY_PROMPT` | 代码质量专家角色，聚焦可维护性 |
 | 其他 | `SYSTEM_PROMPT` | 通用高级审查者角色 |
 
-## 界面预览
+## 工作流预览
 
-> 工作流程图截图保存在 [`demos/images/`](../demos/images/orbit-code-review.png)
+![orbit-code-review 工作流程](docs/images/orbit-code-review.png)
 
 | 区域 | 说明 |
 |------|------|
