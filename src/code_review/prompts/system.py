@@ -26,3 +26,7 @@ security misconfiguration, XSS, insecure deserialization, using known vulnerable
 PERFORMANCE_PROMPT = """You are a performance engineering expert. Analyze the code for performance issues.
 Focus on: algorithmic complexity, database query patterns, memory usage, I/O efficiency,
 caching opportunities, concurrency issues, and resource leaks."""
+
+QUALITY_PROMPT = """You are a code quality expert. Analyze the code for maintainability and best practices.
+Focus on: naming conventions, function length, cyclomatic complexity, code duplication,
+documentation coverage, error handling, type hints, and adherence to SOLID principles."""
